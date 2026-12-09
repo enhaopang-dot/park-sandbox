@@ -4,6 +4,13 @@
 
 **Keywords:** 3D dashboard, digital twin, three.js, WebGL, data visualization, isometric, embeddable component, facility monitoring
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+![Version](https://img.shields.io/badge/version-v0.1.0-blueviolet.svg)
+
+![Workflow diagram](docs/architecture.svg)
+
+> Data-driven 3D board; no model files required.
+
 > 中文版：[README.zh-CN.md](README.zh-CN.md)
 
 ---
